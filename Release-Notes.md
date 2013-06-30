@@ -1,2 +1,2 @@
-* **v1.0.8 (Android 1.6 and higher) ** - Fixes issue with correctly calculating the Time-To-First-Fix (TTFF) value (Note: on Android 4.1 and below, your system clock must be accurate to calculate an accurate TTFF value)
+* **v1.0.8 (Android 1.6 and higher)** - Fixes issue with correctly calculating the Time-To-First-Fix (TTFF) value (Note: on Android 4.1 and below, your system clock must be accurate to calculate an accurate TTFF value)
 * **v1.0.7** - Fixes issue with drawing sky view of satellites off-screen on Android 4.0 and higher
