@@ -26,11 +26,11 @@ Here's the Github repo:
 
 If you plan on submitting improvements, I suggest you fork this project (instead of cloning this repo directly) and work off of your forked repo so you can commit to your own GPSTest repository and use Github's Pull Request feature to submit improvements for review.
 
-Then, in Eclipse do "File->Import->Android->Existing Android Code Into Workspace", and point to the directory where you cloned the repo.
+Then, in Eclipse do `File->Import->Android->Existing Android Code Into Workspace`, and point to the directory where you cloned the repo.
 
-Since we use ActionBarSherlock (ABS) to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, do "File->Import->Android->Existing Android Code Into Workspace" and point to the `ActionBarSherlock` folder within the main project.
+Since we use ActionBarSherlock (ABS) to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, again do `File->Import->Android->Existing Android Code Into Workspace` and point to the `ActionBarSherlock` folder within the main project.
 
-And, since we use the Google Play Services SDK for the Google Maps API v2, you'll also need to import this project include in the repo - so, do "File->Import->Android->Existing Android Code Into Workspace" again and this time point to `google-play-services_lib` folder within the main project.
+And, since we use the Google Play Services SDK for the Google Maps API v2, you'll also need to import this project include in the repo - so, do `File->Import->Android->Existing Android Code Into Workspace` again and this time point to `google-play-services_lib` folder within the main project.
 
 #### Building and running the project
 
@@ -48,3 +48,7 @@ Then, run the Android project on your device or an Android emulator.
 #### Setting up your own Google Maps v2 API key
 
 To see map tiles when using the Google Maps v1 API under debug mode, you'll need to get your own Maps API key via the [Google API console](https://code.google.com/apis/console/) - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/AndroidManifest.xml#L68) file.
+
+### Troubleshooting
+
+If the projects won't compile, check the `Properties->Android` tab for the GPSTest project, and make sure the two library projects (ActionBarSherlock and Google Play Services) are included as library references.  If they aren't, remove whatever projects are listed there and re-add these two projects.  Then, clean all the projects and rebuild them as stated above.
