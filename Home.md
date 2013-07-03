@@ -28,9 +28,9 @@ If you plan on submitting improvements, I suggest you fork this project (instead
 
 Then, in Eclipse do `File->Import->Android->Existing Android Code Into Workspace`, and point to the directory where you cloned the repo.
 
-Since we use ActionBarSherlock (ABS) to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, again do `File->Import->Android->Existing Android Code Into Workspace` and point to the `ActionBarSherlock` folder within the main project.
+Since ActionBarSherlock (ABS) is used to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, again do `File->Import->Android->Existing Android Code Into Workspace` and point to the `ActionBarSherlock` folder within the main project.
 
-And, since we use the Google Play Services SDK for the Google Maps API v2, you'll also need to import this project include in the repo - so, do `File->Import->Android->Existing Android Code Into Workspace` again and this time point to `google-play-services_lib` folder within the main project.
+And, the Google Play Services SDK is used for the Google Maps API v2, you'll also need to import this project include in the repo - so, do `File->Import->Android->Existing Android Code Into Workspace` again and this time point to `google-play-services_lib` folder within the main project.
 
 #### Building and running the project
 
