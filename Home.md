@@ -28,12 +28,23 @@ If you plan on submitting improvements, I suggest you fork this project (instead
 
 Then, in Eclipse do "File->Import->Android->Existing Android Code Into Workspace", and point to the directory where you cloned the repo.
 
+Since we use ActionBarSherlock (ABS) to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, do "File->Import->Android->Existing Android Code Into Workspace" and point to the `ActionBarSherlock` folder within the main project.
+
+And, since we use the Google Play Services SDK for the Google Maps API v2, you'll also need to import this project include in the repo - so, do "File->Import->Android->Existing Android Code Into Workspace" again and this time point to `google-play-services_lib` folder within the main project.
+
 #### Building and running the project
 
-Use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
+At this point its a good idea to clean all the projects.  Then, build the ActionBarSherlock project.  Then, build the Google Play Services SDK project.  Finally, build GPSTest.
+
+Then, run the Android project on your device or an Android emulator.  
+
+**NOTE** - To run GPSTest when using the Google Play services SDK and Google Maps API v2, you must use either:
+
+* A compatible Android device that runs Android 2.2 or higher and includes Google Play Store.
+* The Android emulator with an [AVD that runs the Google APIs platform based on Android 4.2.2 or higher](http://stackoverflow.com/questions/13691943/this-app-wont-run-unless-you-update-google-play-services-via-bazaar/13869332#13869332).
 
 ### Customization
 
-#### Setting up your own Google Maps v1 API key
+#### Setting up your own Google Maps v2 API key
 
-To see map tiles when using the Google Maps v1 API, you'll need to get your own Maps API key.  You can replace the current key with your own key in the [`gps_map.xml`](https://github.com/barbeau/gpstest/blob/master/res/layout/gps_map.xml#L31) layout file.
+To see map tiles when using the Google Maps v1 API under debug mode, you'll need to get your own Maps API key via the [Google API console](https://code.google.com/apis/console/) - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/AndroidManifest.xml#L68) file.
