@@ -47,7 +47,7 @@ Then, run the Android project on your device or an Android emulator.
 
 #### Setting up your own Google Maps v2 API key
 
-To see map tiles when using the Google Maps v1 API under debug mode, you'll need to get your own Maps API key via the [Google API console](https://code.google.com/apis/console/) - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/AndroidManifest.xml#L68) file.
+To see map tiles when using the Google Maps v2 API under debug mode, you'll need to get your own Maps v2 API key via the [Google API console](https://code.google.com/apis/console/) and configure it for your debug key - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/AndroidManifest.xml#L68) file.
 
 ### Troubleshooting
 
