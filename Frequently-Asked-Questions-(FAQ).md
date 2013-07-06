@@ -33,7 +33,7 @@ Android 1.5 and up, in its simplest form.  More advanced versions with an update
 
 See the Android [GpsSatellite documentation](http://developer.android.com/reference/android/location/GpsSatellite.html) for more information on each field shown for each satellite.
 
-### Does GPSTest collect any personal information about me?
+#### Does GPSTest collect any personal information about me?
 
 No!  See our [Privacy Policy](https://github.com/barbeau/gpstest/wiki/Privacy-Policy) for more details.
 
