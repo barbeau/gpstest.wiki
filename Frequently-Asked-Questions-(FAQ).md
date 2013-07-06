@@ -46,3 +46,8 @@ On Android 4.1 and below, your system clock must be accurate to calculate an acc
 #### When I swipe from the Map tab to another tab, I see a brief black flash.  Why is this there?
 
 This is apparently a limitation of the implementation of the Android Maps API v2 on certain devices.  On the devices we've seen it on (HTC EVO 4G LTE, Nexus S 4G), it only appears briefly and doesn't interfere with the operation of the app.  If this issue prevents you from using GPSTest, please contact us on the [support forum](https://groups.google.com/forum/#!forum/gpstest_android).
+
+#### My question wasn't answered here.  What's the next step?
+
+Please feel free to ask questions on the GPSTest Google Group:
+https://groups.google.com/forum/#!forum/gpstest_android
