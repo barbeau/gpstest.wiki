@@ -16,9 +16,9 @@ If you plan on submitting improvements, I suggest you fork this project (instead
 
 Then, in Eclipse do `File->Import->Android->Existing Android Code Into Workspace`, and point to the directory where you cloned the repo.
 
-Since ActionBarSherlock (ABS) is used to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, again do `File->Import->Android->Existing Android Code Into Workspace` and point to the `ActionBarSherlock` folder within the main project.
+Since [ActionBarSherlock (ABS)](http://actionbarsherlock.com/) is used to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, again do `File->Import->Android->Existing Android Code Into Workspace` and point to the `ActionBarSherlock` folder within the main project.
 
-And, the Google Play Services SDK is used for the Google Maps API v2, you'll also need to import this project include in the repo - so, do `File->Import->Android->Existing Android Code Into Workspace` again and this time point to `google-play-services_lib` folder within the main project.
+And, the [Google Play Services SDK](http://developer.android.com/google/play-services/index.html) is used for the [Android Maps API v2](https://developers.google.com/maps/documentation/android/), you'll also need to import this project include in the repo - so, do `File->Import->Android->Existing Android Code Into Workspace` again and this time point to `google-play-services_lib` folder within the main project.
 
 #### Building and running the project
 
@@ -40,6 +40,12 @@ To see map tiles when using the Google Maps v2 API under debug mode, you'll need
 ### Troubleshooting
 
 If the projects won't compile, check the `Properties->Android` tab for the GPSTest project, and make sure the two library projects (ActionBarSherlock and Google Play Services) are included as library references.  If they aren't, remove whatever projects are listed there and re-add these two projects.  Then, clean all the projects and rebuild them as stated above.
+
+### Frequently Asked Questions (FAQ)
+
+Have questions about GPSTest?  See our Frequently Asked Questions (FAQ) page to see if they've been answered there.
+
+### Contact Us
 
 Please feel free to ask questions on the GPSTest Google Group:
 https://groups.google.com/forum/#!forum/gpstest_android
