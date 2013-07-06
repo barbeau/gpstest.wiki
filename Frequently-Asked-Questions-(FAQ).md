@@ -12,7 +12,7 @@ Android 1.5 and up, in its simplest form.  More advanced versions with an update
 
 * Start/Stop - Start/stop the GPS hardware
 * Send Location - After a latitude and longitude has been acquired, you can share this info
-* Inject Time - Injects Time assistance data for GPS into the platform, using information from a  Network Time Protocol (NTP) server
+* Inject Time - Injects Time assistance data for GPS into the platform, using information from a [Network Time Protocol (NTP)](http://support.ntp.org/bin/view/Main/WebHome) server
 * Inject XTRA Data - Injects [XTRA assistance data](http://goo.gl/3RjWX) for GPS into the platform, using information from a XTRA server
 * Clear Aiding Data - Clears all assistance data used for GPS, including NTP and XTRA data (Note: if you select this option, for GPS to work again you’ll need to ‘Inject Time’ and ‘Inject XTRA’ data)
 * Settings - Set map tile type
