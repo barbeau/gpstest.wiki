@@ -39,6 +39,10 @@ See the Android [GpsSatellite documentation](http://developer.android.com/refere
 
 No!  See our [Privacy Policy](https://github.com/barbeau/gpstest/wiki/Privacy-Policy) for more details.
 
-#### Are there any known limitations of GPSTest?
+#### I'm getting a weird value for Time-to-First-Fix.  What's up?
 
-* On Android 4.1 and below, your system clock must be accurate to calculate an accurate Time-To-First-Fix (TTFF) value
+On Android 4.1 and below, your system clock must be accurate to calculate an accurate Time-To-First-Fix (TTFF) value
+
+#### When I swipe from the Map tab to another tab, I see a brief black flash.  Why is this there?
+
+This is apparently a limitation of the implementation of the Android Maps API v2 on certain devices.  On the devices we've seen it on (HTC EVO 4G LTE, Nexus S 4G), it only appears briefly and doesn't interfere with the operation of the app.  If this issue prevents you from using GPSTest, please contact us on the [support forum](https://groups.google.com/forum/#!forum/gpstest_android).
