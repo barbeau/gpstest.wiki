@@ -1,0 +1,38 @@
+Have questions about [GPSTest](https://play.google.com/store/apps/details?id=com.android.gpstest)?  See if they are answered below.
+
+#### What's the purpose of GPSTest?
+
+The main goal of GPSTest is to give application developers and platform implementers an open-source reference application that demonstrates how GPS works on Android devices.  It also allows curious users to better understand GPS on their Android device.
+
+#### What Android devices does GPSTest run on?
+
+Android 1.5 and up, in its simplest form.  More advanced versions with an updated user interface and better Maps (based on Android Maps API v2) is available on Android 2.2 and up.
+
+#### What are the menu buttons for in GPSTest?
+
+* Start/Stop - Start/stop the GPS hardware
+* Send Location - After a latitude and longitude has been acquired, you can share this info
+* Inject Time - Injects Time assistance data for GPS into the platform, using information from a  Network Time Protocol (NTP) server
+* Inject XTRA Data - Injects [XTRA assistance data](http://goo.gl/3RjWX) for GPS into the platform, using information from a XTRA server
+* Clear Aiding Data - Clears all assistance data used for GPS, including NTP and XTRA data (Note: if you select this option, for GPS to work again you’ll need to ‘Inject Time’ and ‘Inject XTRA’ data)
+* Settings - Set map tile type
+
+#### What information is shown in GPSTest for each location fix?
+
+* Latitude and Longitude (in decimal degrees), and Altitude (in meters)
+* Timestamp (Relative to the current time)
+* Speed (meters/sec)
+* Bearing (i.e., Heading) in 0-359 degrees
+* Estimated Horizontal Accuracy (i.e., how accurate the positioning technology thinks the position is)
+* For each satellite observed by the device:
+  * Pseudorandom Noise  (PRN) code
+  * Signal-to-Noise Ratio (SNR)
+  * Elevation (in degrees)
+  * Azimuth (in degrees)
+  * Flags - "E"-flag is shown if the GPS engine has the ephemeris data for the satellite, the "A"-flag is shown if the GPS engine has almanac data for the satellite, and the "U"-flag is shown if the satellite was used by the GPS engine when calculating the most recent GPS fix
+
+See the Android [GpsSatellite documentation](http://developer.android.com/reference/android/location/GpsSatellite.html) for more information on each field shown for each satellite.
+
+#### Are there any known limitations of GPSTest?
+
+* On Android 4.1 and below, your system clock must be accurate to calculate an accurate Time-To-First-Fix (TTFF) value
