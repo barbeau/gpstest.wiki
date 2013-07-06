@@ -16,7 +16,7 @@ Want to build GPSTest from source code?  See our [Developer Guide](https://githu
 
 ### Frequently Asked Questions (FAQ)
 
-Have questions about GPSTest?  See our Frequently Asked Questions (FAQ) page to see if they've been answered there.
+Have questions about GPSTest?  See our [Frequently Asked Questions (FAQ) page](https://github.com/barbeau/gpstest/wiki/Frequently-Asked-Questions-(FAQ)) to see if they've been answered there.
 
 ### Contact Us
 
