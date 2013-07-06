@@ -12,7 +12,7 @@ See the [Release Notes](https://github.com/barbeau/gpstest/wiki/Release-Notes) f
 
 ### Developer Guide
 
-Want to build GPSTest from source code?  See our [Developer Guide](https://github.com/barbeau/gpstest/wiki/Developer-Guide).
+Want to build GPSTest from the source code?  See our [Developer Guide](https://github.com/barbeau/gpstest/wiki/Developer-Guide).
 
 ### Frequently Asked Questions (FAQ)
 
