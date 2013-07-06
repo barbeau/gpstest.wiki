@@ -51,3 +51,5 @@ This is apparently a limitation of the implementation of the Android Maps API v2
 
 Please feel free to ask questions on the GPSTest Google Group:
 https://groups.google.com/forum/#!forum/gpstest_android
+
+...or contact us at barbeaudev (at) gmail dot com.
