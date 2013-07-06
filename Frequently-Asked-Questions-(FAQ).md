@@ -6,7 +6,7 @@ The main goal of GPSTest is to give application developers and platform implemen
 
 #### What Android devices does GPSTest run on?
 
-Android 1.5 and up, in its simplest form.  More advanced versions with an updated user interface and better Maps (based on Android Maps API v2) is available on Android 2.2 and up.
+Android 1.5 and up, in its simplest form.  More advanced versions with an updated user interface and better maps interface (based on Android Maps API v2) is available on Android 2.2 and up.
 
 #### What are the menu buttons for in GPSTest?
 
