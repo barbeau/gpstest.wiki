@@ -1,0 +1,3 @@
+[GPSTest](https://play.google.com/store/apps/details?id=com.android.gpstest) does not collect any information about you or your device.  Only your settings preferences are stored locally on your device, and no information is ever sent to any server associated with the GPSTest app (there is no such server).
+
+Please note that GPSTest v2.0.0 and above uses the [Android Maps API v2](https://developers.google.com/maps/documentation/android/).  To see Google's privacy policy for the Android Maps API v2, which is operated by Google, please see the Android Maps API v2 [Terms of Service](https://developers.google.com/maps/terms).
