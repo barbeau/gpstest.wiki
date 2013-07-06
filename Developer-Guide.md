@@ -1,3 +1,5 @@
+<img src="https://dl.dropboxusercontent.com/u/46443835/GPSTest/GPSTestDeviceMapLandscape.png" width="498" height="287" align=right />
+
 [GPSTest](https://play.google.com/store/apps/details?id=com.android.gpstest) is open-source, and therefore you can build it from code yourself!
 
 First, you'll need a JDK installed.  I recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
