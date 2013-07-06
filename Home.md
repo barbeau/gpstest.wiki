@@ -22,3 +22,5 @@ Have questions about GPSTest?  See our [Frequently Asked Questions (FAQ) page](h
 
 Please feel free to ask questions on the GPSTest Google Group:
 https://groups.google.com/forum/#!forum/gpstest_android
+
+<img src="https://dl.dropboxusercontent.com/u/46443835/GPSTest/GPSTestDeviceMapLandscape.png" width="498" height="287" align=right />
