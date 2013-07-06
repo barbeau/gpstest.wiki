@@ -22,3 +22,5 @@ Have questions about GPSTest?  See our [Frequently Asked Questions (FAQ) page](h
 
 Please feel free to ask questions on the GPSTest Google Group:
 https://groups.google.com/forum/#!forum/gpstest_android
+
+...or contact us at barbeaudev (at) gmail dot com.
