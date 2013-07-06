@@ -4,7 +4,9 @@
 
 First, you'll need a JDK installed.  I recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-Next, I suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) and [Android Plugin for Eclipse](http://developer.android.com/sdk/installing/installing-adt.html).
+Next, I suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  
+
+You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) and [Android Plugin for Eclipse](http://developer.android.com/sdk/installing/installing-adt.html).
 
 #### Getting the code
 
