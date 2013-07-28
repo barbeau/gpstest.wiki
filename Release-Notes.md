@@ -1,6 +1,6 @@
 Below are the release notes for past releases of GPSTest, including links to download past versions.  
 
-*Note that if you install the app from one of the below download links, you must first uninstall the Google Play version and also allow the installation of apps from "Unknown sources".*
+*Note that if you install the app from one of the below download links, you must first uninstall the Google Play version and also allow the installation of apps from "Unknown sources".  This can typically be enabled via "Settings->Applications->Unknown Sources" or "Settings->Security->Unknown Sources".*
 
 * **v2.0.0 (Android 2.2 and higher)** - New look, same great app!  Also fixes several bugs, including GPS being left on after exiting app.  Requires Google Play Services for the new Google Maps v2.0.
 
