@@ -8,7 +8,7 @@ Download the app via the [Google Play store](https://play.google.com/store/apps/
 
 [![Google Play logo](http://www.android.com/images/brand/android_app_on_play_logo_large.png)](https://play.google.com/store/apps/details?id=com.android.gpstest)
 
-See the [Release Notes](https://github.com/barbeau/gpstest/wiki/Release-Notes) for version details.
+See the [Release Notes](https://github.com/barbeau/gpstest/wiki/Release-Notes) for version details, and to download old versions.
 
 ### Developer Guide
 
