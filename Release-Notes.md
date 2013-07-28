@@ -2,7 +2,9 @@ Below are the release notes for past releases of GPSTest, including links to dow
 
 *Note that if you install the app from one of the below download links, you must first uninstall the Google Play version and also allow the installation of apps from "Unknown Sources" (i.e., not Google Play).  This can typically be enabled via "Settings->Applications->Unknown Sources" or "Settings->Security->Unknown Sources".*
 
-* **v2.0.0 (Android 2.2 and higher)** - New look, same great app!  Also fixes several bugs, including GPS being left on after exiting app.  Requires Google Play Services for the new Google Maps v2.0.
+* [**v2.0.1 (Android 2.2 and higher)**](https://play.google.com/store/apps/details?id=com.android.gpstest) - The screen is now kept on by default (changeable in Settings), and you can now swipe tabs on the Status tab when satellites are shown.
+
+* [**v2.0.0 (Android 2.2 and higher)**](https://dl.dropboxusercontent.com/u/46443835/GPSTest/Previous%20builds/GPSTest-v2.0.0.apk) - New look, same great app!  Also fixes several bugs, including GPS being left on after exiting app.  Requires Google Play Services for the new Google Maps v2.0.  [Download here](https://dl.dropboxusercontent.com/u/46443835/GPSTest/Previous%20builds/GPSTest-v2.0.0.apk) - *(First - uninstall previous versions and enable installations for apps from "Unknown Sources")*
 
 * [**v1.0.8 (Android 1.6 and higher)**](https://dl.dropboxusercontent.com/u/46443835/GPSTest/Previous%20builds/GPSTest-v1.0.8.apk) - Fixes issue with correctly calculating the Time-To-First-Fix (TTFF) value (Note: on Android 4.1 and below, your system clock must be accurate to calculate an accurate TTFF value).  [Download here](https://dl.dropboxusercontent.com/u/46443835/GPSTest/Previous%20builds/GPSTest-v1.0.8.apk) - *(First - uninstall previous versions and enable installations for apps from "Unknown Sources")*
 
