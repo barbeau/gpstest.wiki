@@ -49,7 +49,7 @@ To see map tiles when using the Google Maps v2 API under debug mode, you'll need
 
 ### Troubleshooting
 
-If the projects won't compile, check the `Properties->Android` tab for the GPSTest project, and make sure the two library projects (ActionBarSherlock and Google Play Services) are included as library references.  If they aren't, remove whatever projects are listed there and re-add these two projects.  Then, clean all the projects and rebuild them as stated above.
+If the projects won't compile, check the `Properties->Android` tab for the GPSTest project, and make sure all of the library projects are included as library references.  If they aren't, remove whatever projects are listed there and re-add each library project.  Then, clean all the projects and rebuild them as stated above.
 
 ### Frequently Asked Questions (FAQ)
 
