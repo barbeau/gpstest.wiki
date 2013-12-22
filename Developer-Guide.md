@@ -32,11 +32,11 @@ We're using several open-source libraries in the app for various features, so yo
 
 #### Building and running the project
 
-At this point its a good idea to clean all the projects.  Then, build the ActionBarSherlock project.  Then, build the Google Play Services SDK project.  Finally, build GPSTest.
+At this point its a good idea to clean all the projects.  Then, build each of the library projects one by one.  Finally, build GPSTest.
 
-Then, run the Android project on your device or an Android emulator.  
+Then, run the GPSTest project on your device or an Android emulator.  
 
-**NOTE** - To run GPSTest when using the Google Play services SDK and Google Maps API v2, you must use either:
+**NOTE** - GPSTest v2.0.0 and higher require Google Play services SDK and Google Maps API v2, so you must use either:
 
 * A compatible Android device that runs Android 2.2 or higher and includes Google Play Store.
 * The Android emulator with an [AVD that runs the Google APIs platform based on Android 4.2.2 or higher](http://stackoverflow.com/questions/13691943/this-app-wont-run-unless-you-update-google-play-services-via-bazaar/13869332#13869332).
