@@ -18,7 +18,7 @@ If you plan on submitting improvements, I suggest you fork this project (instead
 
 Then, in Eclipse do `File->Import->Android->Existing Android Code Into Workspace`, and point to the directory where you cloned the repo to import the main `GPSTest` project.
 
-We're using several open-source libraries in the app for various features, so you'll need to also import each of the following folders via the `File->Import->Android->Existing Android Code Into Workspace` process:
+We're using several open-source libraries in the app for various features, so you'll also need to import each of the following folders via the `File->Import->Android->Existing Android Code Into Workspace` process:
 
 * `ActionBarSherlock` - [ActionBarSherlock (ABS)](http://actionbarsherlock.com/) - used to support the Action Bar on older Android devices.
 
