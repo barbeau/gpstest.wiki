@@ -18,9 +18,15 @@ If you plan on submitting improvements, I suggest you fork this project (instead
 
 Then, in Eclipse do `File->Import->Android->Existing Android Code Into Workspace`, and point to the directory where you cloned the repo.
 
-Since [ActionBarSherlock (ABS)](http://actionbarsherlock.com/) is used to support the Action Bar on older Android devices, you'll also need to import the ABS project included in the repo - so, again do `File->Import->Android->Existing Android Code Into Workspace` and point to the `ActionBarSherlock` folder within the main project.
+We're using several open-source libraries in the app for various features, so you'll need to also import each of the following folders via the `File->Import->Android->Existing Android Code Into Workspace` process:
 
-And, the [Google Play Services SDK](http://developer.android.com/google/play-services/index.html) is used for the [Android Maps API v2](https://developers.google.com/maps/documentation/android/), you'll also need to import this project include in the repo - so, do `File->Import->Android->Existing Android Code Into Workspace` again and this time point to `google-play-services_lib` folder within the main project.
+* `ActionBarSherlock` - [ActionBarSherlock (ABS)](http://actionbarsherlock.com/) - used to support the Action Bar on older Android devices.
+
+* `google-play-services_lib` - [Google Play Services SDK](http://developer.android.com/google/play-services/index.html) -  used for the [Android Maps API v2](https://developers.google.com/maps/documentation/android/)
+
+* `android-switch-backport-library` - [Android Switch Widget Backport](https://github.com/BoD/android-switch-backport) - adds support for the On/Off switch for versions of Android previous to 4.0.
+
+* `ShowcaseViewLibrary` - [ShowCaseView library](https://github.com/amlcurran/ShowcaseView) - used for the in-app tutorial highlighting the new Action Bar switch for turning GPS on and off.
 
 #### Building and running the project
 
