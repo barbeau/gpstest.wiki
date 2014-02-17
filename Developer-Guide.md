@@ -31,10 +31,6 @@ Please see the [README](https://github.com/barbeau/gpstest/blob/master/README.md
 
 To see map tiles when using the Google Maps v2 API under debug mode, you'll need to get your own Maps v2 API key via the [Google API console](https://code.google.com/apis/console/) and configure it for your debug key - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/AndroidManifest.xml#L68) file.
 
-### Troubleshooting
-
-If the projects won't compile, check the `Properties->Android` tab for the GPSTest project, and make sure all of the library projects are included as library references.  If they aren't, remove whatever projects are listed there and re-add each library project.  Then, clean all the projects and rebuild them as stated above.
-
 ### Frequently Asked Questions (FAQ)
 
 Have questions about GPSTest?  See our [Frequently Asked Questions (FAQ) page](https://github.com/barbeau/gpstest/wiki/Frequently-Asked-Questions-(FAQ)) to see if they've been answered there.
