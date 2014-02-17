@@ -16,25 +16,9 @@ Here's the Github repo:
 
 If you plan on submitting improvements, I suggest you fork this project (instead of cloning this repo directly) and work off of your forked repo so you can commit to your own GPSTest repository and use Github's Pull Request feature to submit improvements for review.
 
-#### Importing the project
+#### Building the project
 
-Then, in Eclipse do `File->Import->Android->Existing Android Code Into Workspace`, and point to the directory where you cloned the repo to import the main `GPSTest` project.
-
-We're using several open-source libraries in the app for various features, so you'll also need to import each of the following folders via the `File->Import->Android->Existing Android Code Into Workspace` process:
-
-* `ActionBarSherlock` - [ActionBarSherlock (ABS)](http://actionbarsherlock.com/) - used to support the Action Bar on older Android devices.
-
-* `google-play-services_lib` - [Google Play Services SDK](http://developer.android.com/google/play-services/index.html) -  used for the [Android Maps API v2](https://developers.google.com/maps/documentation/android/)
-
-* `android-switch-backport-library` - [Android Switch Widget Backport](https://github.com/BoD/android-switch-backport) - adds support for the On/Off switch for versions of Android previous to 4.0.
-
-* `ShowcaseViewLibrary` - [ShowCaseView library](https://github.com/amlcurran/ShowcaseView) - used for the in-app tutorial highlighting the new Action Bar switch for turning GPS on and off.
-
-#### Building and running the project
-
-At this point its a good idea to clean all the projects.  Then, build each of the library projects one by one.  Finally, build GPSTest.
-
-Then, run the GPSTest project on your device or an Android emulator.  
+Please see the [README](https://github.com/barbeau/gpstest/blob/master/README.md) for the most recent build instructions using Android Studio and Gradle.
 
 **NOTE** - GPSTest v2.0.0 and higher require Google Play services SDK and Google Maps API v2, so you must use either:
 
