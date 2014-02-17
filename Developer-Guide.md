@@ -8,7 +8,7 @@ You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) 
 
 #### Getting the code
 
-The GPSTest is versioned using Git, so you can use your favorite Git client or the [Android Studio](http://developer.android.com/sdk/installing/studio.html) to clone the repository
+GPSTest is versioned using Git, so you can use your favorite Git client or the [Android Studio](http://developer.android.com/sdk/installing/studio.html) to clone the repository
 
 Here's the Github repo:
 
