@@ -4,11 +4,11 @@
 
 First, you'll need a JDK installed from the [JDK Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-Next, I suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) and [Android Plugin for Eclipse](http://developer.android.com/sdk/installing/installing-adt.html).
+You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) and [Android Studio](http://developer.android.com/sdk/installing/studio.html).
 
 #### Getting the code
 
-The GPSTest is versioned using Git, so you can use your favorite Git client or the [Eclipse Git Plugin "EGit"](http://www.eclipse.org/egit/download/) to clone the repository
+The GPSTest is versioned using Git, so you can use your favorite Git client or the [Android Studio](http://developer.android.com/sdk/installing/studio.html) to clone the repository
 
 Here's the Github repo:
 
