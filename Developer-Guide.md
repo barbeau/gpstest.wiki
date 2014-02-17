@@ -20,7 +20,7 @@ If you plan on submitting improvements, I suggest you fork this project (instead
 
 Please see the [README](https://github.com/barbeau/gpstest/blob/master/README.md) for the most recent build instructions using Android Studio and Gradle.
 
-**NOTE** - GPSTest v2.0.0 and higher require Google Play services SDK and Google Maps API v2, so you must use either:
+**NOTE** - GPSTest v2.0.0 and higher require Google Play services SDK and Google Maps API v2, so to run the project you must use either:
 
 * A compatible Android device that runs Android 2.2 or higher and includes Google Play Store.
 * The Android emulator with an [AVD that runs the Google APIs platform based on Android 4.2.2 or higher](http://stackoverflow.com/questions/13691943/this-app-wont-run-unless-you-update-google-play-services-via-bazaar/13869332#13869332).
