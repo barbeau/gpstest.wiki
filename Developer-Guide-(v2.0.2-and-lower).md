@@ -1,6 +1,6 @@
 <img src="https://dl.dropboxusercontent.com/u/46443835/GPSTest/GPSTestDeviceMapLandscape.png" width="498" height="287" align=right />
 
-** NOTE: This developer guide is for GPSTest v2.0.2 and lower.  Please see the current [Developer Guide](https://github.com/barbeau/gpstest/wiki/Developer-Guide) for the most recent instructions for using Android Studio and Gradle.
+**NOTE: This developer guide is for GPSTest v2.0.2 and lower.  Please see the current [Developer Guide](https://github.com/barbeau/gpstest/wiki/Developer-Guide) for the most recent instructions for using Android Studio and Gradle.**
 
 [GPSTest](https://play.google.com/store/apps/details?id=com.android.gpstest) is open-source, and therefore you can build it from code yourself!
 
