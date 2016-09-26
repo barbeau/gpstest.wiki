@@ -29,7 +29,7 @@ Please see the [README](https://github.com/barbeau/gpstest/blob/master/README.md
 
 #### Setting up your own Google Maps v2 API key
 
-To see map tiles when using the Google Maps v2 API under debug mode, you'll need to get your own Maps v2 API key via the [Google API console](https://code.google.com/apis/console/) and configure it for your debug key - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/AndroidManifest.xml#L68) file.
+To see map tiles when using the Google Maps v2 API under debug mode, you'll need to get your own Maps v2 API key via the [Google API console](https://code.google.com/apis/console/) and configure it for your debug key - see [these instructions](https://developers.google.com/maps/documentation/android/start#the_google_maps_api_key).  You can replace the current key with your own key in the [`AndroidManifest.xml`](https://github.com/barbeau/gpstest/blob/master/GPSTest/src/main/AndroidManifest.xml#L65) file.
 
 ### Frequently Asked Questions (FAQ)
 
