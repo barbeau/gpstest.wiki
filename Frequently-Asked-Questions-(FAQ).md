@@ -1,1 +1,1 @@
-Moved to [FAQ](https://github.com/barbeau/gpstest/blob/master/FAQ.md).
+This page has been moved to [here](https://github.com/barbeau/gpstest/blob/master/FAQ.md).
