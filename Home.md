@@ -1,5 +1,3 @@
-#GPSTest
-
 GPSTest is the most popular [open-source](http://www.apache.org/licenses/LICENSE-2.0.html) GPS testing application for [Android](http://www.android.com/).  Its intended primarily for platform and application developers so they can better understand how GPS is implemented and used in an Android application, but can also be useful to end users curious about GPS!
 
 Download the app via the [Google Play store](https://play.google.com/store/apps/details?id=com.android.gpstest).
