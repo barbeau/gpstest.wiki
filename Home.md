@@ -2,7 +2,7 @@ GPSTest is the most popular [open-source](http://www.apache.org/licenses/LICENSE
 
 Download the app via the [Google Play store](https://play.google.com/store/apps/details?id=com.android.gpstest).
 
-[![Google Play logo](http://www.android.com/images/brand/android_app_on_play_logo_large.png)](https://play.google.com/store/apps/details?id=com.android.gpstest)
+[<img src="https://www.seo-suedwest.de/bilder/Android-app-on-google-play.png" width=50% title="Download the app via the Google Play store" alt="Google Play logo">](https://play.google.com/store/apps/details?id=com.android.gpstest)
 
 See the [Release Notes](https://github.com/barbeau/gpstest/wiki/Release-Notes) for version details, and to download old versions.
 
