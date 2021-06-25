@@ -14,7 +14,7 @@ If you tap on the "Send feedback" feature (starting in v3.1.4), a new email will
 * If your device supports injecting time data
 * If your device supports deleting assist data
 
-You can remove any of this information from the body of the email to avoid sending it to the support email address for GPSTest, although it may impact our ability to help solve problems.
+You can remove any of this information from the body of the email to avoid sending it to the support email address for GPSTest, although it may impact my ability to help solve problems.
 
 Please note that the [Google Play version](https://play.google.com/store/apps/details?id=com.android.gpstest) of GPSTest v2.0.0 and above uses the [Android Maps API v2](https://developers.google.com/maps/documentation/android/).  To see Google's privacy policy for the Android Maps API v2, which is operated by Google, please see the Android Maps API v2 [Terms of Service](https://developers.google.com/maps/terms).
 
